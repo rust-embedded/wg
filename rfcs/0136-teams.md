@@ -136,7 +136,7 @@ within the rust-embedded org.
 
 - Mandatory: Read the [Rust API guidelines] before you start reviewing PRs that add new API.
 
-[Rust API guidelines]: https://rust-lang-nursery.github.io/api-guidelines/about.html
+[Rust API guidelines]: https://rust-lang.github.io/api-guidelines/about.html
 
 ### Publishing
 
